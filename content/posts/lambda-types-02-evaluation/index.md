@@ -1,7 +1,7 @@
 +++
 title = "Lambda in types, part 2: Making the compiler do the paperwork"
 date = 2026-12-02T09:00:00
-draft = true
+draft = false
 description = "An entirely unnecessary evaluator made from associated types, lexical environments, closures, and suspended arguments. Identity finally gets something done."
 [taxonomies]
 tags = ["rust", "lambda-calculus", "type-system"]
