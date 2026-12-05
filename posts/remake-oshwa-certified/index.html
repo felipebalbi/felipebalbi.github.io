@@ -1,0 +1,45 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta content="width=device-width,initial-scale=1" name=viewport><script>(function () {
+      var stored;
+      try { stored = sessionStorage.getItem('theme'); } catch (_) {}
+      var theme;
+      if (stored === 'light' || stored === 'dark') {
+        theme = stored;
+      } else {
+        theme = (window.matchMedia &&
+                 window.matchMedia('(prefers-color-scheme: dark)').matches)
+                 ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+    })();</script><title>REMAKE is OSHWA-certified · Felipe Balbi</title><meta content="REMAKE has received OSHWA certification US002880. A short update on open hardware, the board I'm using, and what's waiting for the new year." name=description><meta content="Felipe Balbi" name=author><link as=font crossorigin href=/fonts/aporetic-serif-regular.woff2 rel=preload type=font/woff2><link as=font crossorigin href=/fonts/aporetic-sans-regular.woff2 rel=preload type=font/woff2><link href="https://balbi.sh/style.css?h=f816e3a3a219740f5a95" rel=stylesheet><link title="Felipe Balbi (Atom)" href=https://balbi.sh/atom.xml rel=alternate type=application/atom+xml><link title="Felipe Balbi (RSS)" href=https://balbi.sh/rss.xml rel=alternate type=application/rss+xml><link href=https://balbi.sh/posts/remake-oshwa-certified/ rel=canonical><link href=https://balbi.sh/favicon.svg rel=icon type=image/svg+xml><meta content="REMAKE is OSHWA-certified" property=og:title><meta content="REMAKE has received OSHWA certification US002880. A short update on open hardware, the board I'm using, and what's waiting for the new year." property=og:description><meta content=article property=og:type><meta content=https://balbi.sh/posts/remake-oshwa-certified/ property=og:url><meta content=summary name=twitter:card><body><div class=wrap><header class=site-header><a class=site-name href=https://balbi.sh>Felipe Balbi</a><nav aria-label=Primary class=site-nav><a class=active href=/posts/>Posts</a><a href=/pico-de-gallo/>Pico de Gallo Book</a><button aria-label="Toggle color theme" title="Toggle color theme" class=theme-toggle id=theme-toggle type=button><svg viewbox="0 0 24 24" aria-hidden=true class=icon-sun fill=none stroke=currentColor stroke-linecap=round stroke-linejoin=round stroke-width=2><circle cx=12 cy=12 r=4 /><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg> <svg viewbox="0 0 24 24" aria-hidden=true class=icon-moon fill=none stroke=currentColor stroke-linecap=round stroke-linejoin=round stroke-width=2><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button></nav></header><main><article><h1>REMAKE is OSHWA-certified</h1><div class=post-meta><time datetime=2026-12-05>December 5, 2026</time><span class=post-tags> <a href=https://balbi.sh/tags/embedded/>embedded</a> <a href=https://balbi.sh/tags/keyboards/>keyboards</a> <a href=https://balbi.sh/tags/hardware/>hardware</a> <a href=https://balbi.sh/tags/open-source/>open-source</a> </span><span>2 min read</span></div><p><a href=https://balbi.sh/posts/remake-introducing/>REMAKE</a>, my 36-key wireless split keyboard, is now <strong>certified open-source hardware</strong> by the <a href=https://oshwa.org/ rel=external>Open Source Hardware Association</a>. The certification was approved on <strong>December 4, 2026</strong>, with the identifier <strong><a href=https://certification.oshwa.org/us002880.html rel=external>US002880</a></strong>.<p>The keyboard has a number now. Fortunately, it didn’t need another key.</p><span id=continue-reading></span><h2 id=open-means-the-editable-files-too>Open means the editable files, too</h2><p>The <a href=https://certification.oshwa.org/us002880.html rel=external>certification record</a> covers <strong>REMAKE version 0.3</strong>. The <a href=https://github.com/6mil-Labs/remake rel=external>hardware repository</a> includes the editable KiCad board and schematic, FreeCAD case sources, assembly instructions, and fabrication exports. Gerbers are useful for ordering boards but they wouldn’t allow you to make your own changes to the design.<p>The hardware uses <strong>CERN-OHL-S-2.0</strong>, the RMK-based Miryoku firmware uses <strong>MIT</strong>, and the documentation is available under <strong>CC-BY-SA-4.0</strong>. Third-party components keep their own licences and notices.<p>The certification mark and assigned identifier are now in the README, schematic, and both sides of the PCB silkscreen. This recognizes the project’s open-source hardware compliance, not electrical safety, radio performance, or mechanical fit. Those still need their own checks.<h2 id=since-the-first-post>Since the first post</h2><p>The biggest change isn’t in a render: <strong>I’m using REV 0.2 now</strong>. When I wrote the introduction, physical validation was still ahead of me. The repository now records REV 0.2 as fully validated.<p>Meanwhile, the next revision has been getting some attention:<ul><li>Refined PCB outlines and preliminary FreeCAD cases, including a shelf to support the board. PCB v0.3 uses <strong>Case v1.0</strong>; the case and PCB version numbers are separate.<li>Battery receptacles moved <strong>4 mm upward</strong> to give the leads more slack.<li>Tidier silkscreen, shared logo artwork, and the certification markings.<li>A <strong><code>make production</code></strong> entry point shared by local builds and release CI. It derives the revision from Git and builds the checked fabrication bundle in a temporary project, without rewriting the editable sources.</ul><p>The <a href=https://github.com/6mil-Labs/remake/releases/tag/v0.3 rel=external>v0.3 prerelease</a> has the design sources and exports to inspect. REV 0.3 and the marking update, REV 0.3.1, still await physical validation. An open-hardware certificate doesn’t turn a prototype into a tested assembly.<p>I’m leaving REV 0.3 for the new year. For now, I’ll keep using REV 0.2 and enjoy this milestone: a small keyboard of my own, with the sources available for someone else to make it theirs.<nav class=post-nav><a href=/posts/>← All posts</a></nav></article></main><footer class=site-footer><div>© 2026 Felipe Balbi</div><div><a href=https://github.com/felipebalbi rel=me>GitHub</a> · <a href=/atom.xml>Atom</a> · <a href=/rss.xml>RSS</a></div></footer></div><script>(function () {
+      var root = document.documentElement;
+      var btn  = document.getElementById('theme-toggle');
+      var mql  = window.matchMedia('(prefers-color-scheme: dark)');
+
+      function userChose() {
+        try {
+          var v = sessionStorage.getItem('theme');
+          return v === 'light' || v === 'dark';
+        } catch (_) { return false; }
+      }
+
+      function setTheme(t, persist) {
+        root.setAttribute('data-theme', t);
+        if (persist) {
+          try { sessionStorage.setItem('theme', t); } catch (_) {}
+        }
+      }
+
+      if (btn) {
+        btn.addEventListener('click', function () {
+          var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+          setTheme(next, true);
+        });
+      }
+
+      // Follow OS until the user makes a manual choice.
+      if (mql.addEventListener) {
+        mql.addEventListener('change', function (e) {
+          if (!userChose()) setTheme(e.matches ? 'dark' : 'light', false);
+        });
+      }
+    })();</script>

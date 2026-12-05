@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Felipe Balbi</title>
+    <link>https://balbi.sh</link>
+    <description>Notes on embedded systems, Rust, and the craft of writing software.</description>
+    <generator>Zola</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://balbi.sh/tags/open-source/rss.xml" rel="self" type="application/rss+xml"/>
+    
+    <item>
+      <title>REMAKE is OSHWA-certified</title>
+      <link>https://balbi.sh/posts/remake-oshwa-certified/</link>
+      <guid isPermaLink="true">https://balbi.sh/posts/remake-oshwa-certified/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Felipe Balbi</dc:creator>
+      <description>&lt;p&gt;&lt;a href=&quot;https://balbi.sh/posts/remake-introducing/&quot;&gt;REMAKE&lt;/a&gt;, my 36-key wireless split
+keyboard, is now &lt;strong&gt;certified open-source hardware&lt;/strong&gt; by the
+&lt;a rel=&quot;external&quot; href=&quot;https://oshwa.org/&quot;&gt;Open Source Hardware Association&lt;/a&gt;. The certification
+was approved on &lt;strong&gt;December 4, 2026&lt;/strong&gt;, with the identifier
+&lt;strong&gt;&lt;a rel=&quot;external&quot; href=&quot;https://certification.oshwa.org/us002880.html&quot;&gt;US002880&lt;/a&gt;&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;The keyboard has a number now. Fortunately, it didn’t need another key.&lt;/p&gt;</description>
+      
+      <content:encoded>&lt;p&gt;&lt;a href=&quot;https://balbi.sh/posts/remake-introducing/&quot;&gt;REMAKE&lt;/a&gt;, my 36-key wireless split
+keyboard, is now &lt;strong&gt;certified open-source hardware&lt;/strong&gt; by the
+&lt;a rel=&quot;external&quot; href=&quot;https://oshwa.org/&quot;&gt;Open Source Hardware Association&lt;/a&gt;. The certification
+was approved on &lt;strong&gt;December 4, 2026&lt;/strong&gt;, with the identifier
+&lt;strong&gt;&lt;a rel=&quot;external&quot; href=&quot;https://certification.oshwa.org/us002880.html&quot;&gt;US002880&lt;/a&gt;&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;The keyboard has a number now. Fortunately, it didn’t need another key.&lt;/p&gt;
+&lt;span id=&quot;continue-reading&quot;&gt;&lt;/span&gt;&lt;h2 id=&quot;open-means-the-editable-files-too&quot;&gt;Open means the editable files, too&lt;/h2&gt;
+&lt;p&gt;The &lt;a rel=&quot;external&quot; href=&quot;https://certification.oshwa.org/us002880.html&quot;&gt;certification record&lt;/a&gt; covers &lt;strong&gt;REMAKE version 0.3&lt;/strong&gt;.
+The &lt;a rel=&quot;external&quot; href=&quot;https://github.com/6mil-Labs/remake&quot;&gt;hardware repository&lt;/a&gt; includes the editable KiCad board and
+schematic, FreeCAD case sources, assembly instructions, and fabrication
+exports. Gerbers are useful for ordering boards but they wouldn’t
+allow you to make your own changes to the design.&lt;/p&gt;
+&lt;p&gt;The hardware uses &lt;strong&gt;CERN-OHL-S-2.0&lt;/strong&gt;, the RMK-based Miryoku firmware uses
+&lt;strong&gt;MIT&lt;/strong&gt;, and the documentation is available under &lt;strong&gt;CC-BY-SA-4.0&lt;/strong&gt;.
+Third-party components keep their own licences and notices.&lt;/p&gt;
+&lt;p&gt;The certification mark and assigned identifier are now in the README,
+schematic, and both sides of the PCB silkscreen. This recognizes the
+project’s open-source hardware compliance, not electrical safety, radio
+performance, or mechanical fit. Those still need their own checks.&lt;/p&gt;
+&lt;h2 id=&quot;since-the-first-post&quot;&gt;Since the first post&lt;/h2&gt;
+&lt;p&gt;The biggest change isn’t in a render: &lt;strong&gt;I’m using REV 0.2 now&lt;/strong&gt;. When I
+wrote the introduction, physical validation was still ahead of me. The
+repository now records REV 0.2 as fully validated.&lt;/p&gt;
+&lt;p&gt;Meanwhile, the next revision has been getting some attention:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Refined PCB outlines and preliminary FreeCAD cases, including a shelf
+to support the board. PCB v0.3 uses &lt;strong&gt;Case v1.0&lt;/strong&gt;; the case and PCB
+version numbers are separate.&lt;/li&gt;
+&lt;li&gt;Battery receptacles moved &lt;strong&gt;4 mm upward&lt;/strong&gt; to give the leads more slack.&lt;/li&gt;
+&lt;li&gt;Tidier silkscreen, shared logo artwork, and the certification markings.&lt;/li&gt;
+&lt;li&gt;A &lt;strong&gt;&lt;code&gt;make production&lt;/code&gt;&lt;/strong&gt; entry point shared by local builds and release
+CI. It derives the revision from Git and builds the checked fabrication
+bundle in a temporary project, without rewriting the editable sources.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The &lt;a rel=&quot;external&quot; href=&quot;https://github.com/6mil-Labs/remake/releases/tag/v0.3&quot;&gt;v0.3 prerelease&lt;/a&gt; has the design sources and exports to
+inspect. REV 0.3 and the marking update, REV 0.3.1, still await physical
+validation. An open-hardware certificate doesn’t turn a prototype into a
+tested assembly.&lt;/p&gt;
+&lt;p&gt;I’m leaving REV 0.3 for the new year. For now, I’ll keep using REV 0.2
+and enjoy this milestone: a small keyboard of my own, with the sources
+available for someone else to make it theirs.&lt;/p&gt;
+</content:encoded>
+    </item>
+    
+  </channel>
+</rss>
