@@ -1,7 +1,7 @@
 +++
 title = "Lambda in types, part 3: Two booleans in a trench coat"
 date = 2026-12-09T09:00:00
-draft = true
+draft = false
 description = "True and false are functions choosing arguments. Conditional selection and short-circuit logic emerge without adding a single boolean rule to the Rust evaluator."
 [taxonomies]
 tags = ["rust", "lambda-calculus", "type-system"]
