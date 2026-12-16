@@ -1,7 +1,7 @@
 +++
 title = "Lambda in types, part 4: Two is a function now"
 date = 2026-12-16T09:00:00
-draft = true
+draft = false
 description = "Church numerals turn counting into repeated application. We make zero through three, discover that zero is false, and refuse to mistake parity for arithmetic testing."
 [taxonomies]
 tags = ["rust", "lambda-calculus", "type-system"]
