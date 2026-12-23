@@ -1,7 +1,7 @@
 +++
 title = "Lambda in types, part 5: An entire post about adding one"
 date = 2026-12-23T09:00:00
-draft = true
+draft = false
 description = "Deriving successor from Church iteration, counting the binders, and discovering why a computed three need not look like a literal three. A festive misuse of a compiler."
 [taxonomies]
 tags = ["rust", "lambda-calculus", "type-system"]
