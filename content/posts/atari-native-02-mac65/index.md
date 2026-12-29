@@ -183,3 +183,7 @@ If MAC/65 assembled just one `RTS`, why does DDT show two?
 [ram]: color-c5-memory.png
 [zp]: color-42-asm.png
 [ddt]: color-42-disassembly.png
+
+[Next · Part 3, Where did the other six bytes go?][next]
+
+[next]: @/posts/atari-native-03-executable/index.md
