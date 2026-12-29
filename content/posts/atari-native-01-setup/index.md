@@ -306,3 +306,7 @@ before comparing addresses across runs.
 [dis3]: run3-before-dis.png
 [stop3]: run3-stop-hex.png
 [end3]: run3-stop-dis.png
+
+[Next · Part 2, What did MAC/65 assemble?][next]
+
+[next]: @/posts/atari-native-02-mac65/index.md
