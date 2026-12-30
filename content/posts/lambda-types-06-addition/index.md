@@ -1,7 +1,7 @@
 +++
 title = "Lambda in types, part 6: Five, after considerable administration"
 date = 2026-12-30T09:00:00
-draft = true
+draft = false
 description = "A Church numeral can repeat successor as easily as negation. Addition follows, the compiler remains employed, and two plus three receives the scrutiny it never asked for."
 [taxonomies]
 tags = ["rust", "lambda-calculus", "type-system"]
